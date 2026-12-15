@@ -104,6 +104,15 @@ Each pattern lists its **anatomy** (top to bottom), **when to use it**, **rules*
 
 ---
 
+## PT-08 · Payment Provider Sheets
+Checkout or top-up screen stays visible under a 65% scrim. Sheets in order: **account details** (CIF/account + linked mobile, *Send code*) → **enter code** (6-box OTP, *Resend in 0:30*, *Pay / Top up {amount}*) → **confirming** (no handle, progress) → **success screen** or **failure sheet** (*Try again* / *Choose different method*). Specs: `05` §Checkout & payment. Reference: `249:6050`–`249:6450`.
+
+## PT-09 · Success Screen
+One anatomy for every completion: order placed, paid with wallet, top-up done. See `05` §Success screen. Content = what happened (title), what's next (subtitle), a summary card of 3 rows, one primary + one outlined secondary.
+
+## PT-10 · Wallet Top-Up
+Amount card (48 field + preset chips) → Sudanese bank & wallet apps list (PT row spec) or International tab → provider button (*Continue with Bankak · amount*) → PT-08 → PT-09. When topping up mid-checkout, the success screen offers *Complete order · amount* + *Review checkout*.
+
 ## Choosing a pattern
 | You need to… | Use |
 |---|---|

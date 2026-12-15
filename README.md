@@ -27,7 +27,13 @@ brain/
 
 ## Use it with an agent + Figma MCP
 
-1. Clone the repo into your workspace.
+1. Clone the repo into your workspace:
+   ```bash
+   gh repo clone moeakasha/Dawa-Now-Design-Language
+   # or
+   git clone https://github.com/moeakasha/Dawa-Now-Design-Language.git
+   ```
+   Pull often (`git pull`): the brain grows as the design evolves.
 2. Connect the **Figma MCP** in your agent (Claude Code, Cursor, VS Code…), signed in to an account that can open the `Pharma-App` file.
 3. Open the repo as the project folder. Claude Code picks up `CLAUDE.md` automatically. Other agents: point them at `AGENTS.md`, or start with *"Read AGENTS.md and follow it."*
 4. Ask for design work as usual. The agent loads the brain, checks the live Figma file, designs in a new Section, then writes what it learned back here.

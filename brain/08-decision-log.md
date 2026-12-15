@@ -5,6 +5,48 @@ Format: `D-NNN · date · decision`, followed by context, why, and what it affec
 
 ---
 
+### D-024 · 2026-12-15 · Row icons are soft grey; only brand logos keep colour
+- **Decision:** 32 round icon, `#636363` 5% fill, black glyph — including the Dawa Now Wallet icon. Bankak/Fawry/Apple Pay etc. keep their brand image.
+- **Why:** one quiet icon language; colour is reserved for brands and the single primary action. Designer set it on `249:7706`.
+
+### D-023 · 2026-12-15 · No badges that every option carries
+- **Decision:** removed "Instant" / "Fastest" tags from payment-app lists.
+- **Why:** a label on every row tells nothing apart (less is more).
+
+### D-022 · 2026-12-15 · One success-screen anatomy for every completion
+- **Decision:** order placed (Bankak, cash, wallet) and wallet top-up all use benchmark `249:6651`: check mark, message, summary card of rows, primary + outlined secondary. *Download Invoice* is an in-card link, not a button.
+- **Affects:** `249:7660`, `249:7816`, `249:7608`, `249:8534`.
+
+### D-021 · 2026-12-15 · Corner smoothing 100% everywhere
+- **Decision:** iOS-style smoothing on every rounded corner.
+
+### D-020 · 2026-12-15 · Wallet journeys mirror the BOK checkout exactly
+- **Decision:** wallet checkout and wallet top-up reuse BOK specs for sheets, fields, OTP, buttons, cards, rows, Back button and scrim (`05` §Checkout & payment).
+- **Why:** the same payment moment must feel identical whichever method the customer picks.
+
+### D-019 · 2026-12-15 · Checkout Bankak section `249:5483` is the single source of truth
+- **Decision:** the designer's final BOK checkout defines payment UI. Any deviation elsewhere is a bug, not a variant.
+
+### D-018 · 2026-12-10 · Prescription is asked for when adding to the cart, not at checkout
+- **Decision:** tapping + on a *Require Prescription* item opens a modal: **Take a photo** · **Upload from gallery** · *Skip for now* ("Our pharmacist will ask for it before delivery"). After an upload, a preview appears, then *Add to cart*. The item tag turns green (*Prescription added*) or stays orange (*Prescription needed*) if skipped.
+- **Why:** asking at checkout causes drop-off at the most expensive moment. Asking in context, with a skip, keeps the flow moving without blocking.
+- **Affects:** `197:1443`, `197:1536`, `197:1616`, `197:1708`. Removes the prescription row from checkout.
+
+### D-017 · 2026-12-10 · Checkout: one screen, changes in sheets, Bankak + cash
+- **Decision:** a single checkout screen (delivery details, delivery speed, payment, prescription, total). Changing location or number opens a bottom sheet with saved items plus *Add new location* / *Add another number*. Payment is **Bankak (BOK)**, with a red Apple-Pay-style button, or **Cash on delivery**, with a black *Place order* button. The total appears for the first time here, once delivery is chosen.
+- **Why:** Uber and HungerStation show everything on one scannable screen and keep edits in context. One filled action per screen. The pay method decides the button.
+
+### D-016 · 2026-12-10 · Login help = “Can’t sign in? Get help” link + help card
+- **Decision:** on the welcome story, help sits as a quiet text link under the sign-in button (“Can’t sign in? **Get help**”), with no header Support. Tapping it, or a failed sign-in, shows a card above the button: “Can’t sign in?”, a short reassurance, and two outlined actions: **Call hotline** and **WhatsApp us**.
+- **Why:** help appears where the friction happens, in the thumb zone, without adding a second primary action. Hotline and WhatsApp cover the critical moment. Email was dropped as too slow.
+- **Explored:** header pill, three-channel sheet, call button beside the CTA, urgent chip (section `146:719`).
+- **Affects:** `143:5200`, `147:803`.
+
+### D-015 · 2026-12-09 · No Next buttons on the welcome story; search comes first after sign-in
+- **Decision:** the welcome story auto-plays with only *Continue with Google* and *Support*. After sign-in, the first landing is a quick medicine search with one-tap add and a − n + stepper, plus a floating cart bar. *Skip for now* leads to Home, which adapts (search banner, empty regular-medicines card). The cart persists on Home until checkout.
+- **Why:** stakeholder input. Someone in an urgent situation is frustrated by tapping through slides. The product's job is getting medicine fast (P1).
+- **Affects:** `93:394`. Supersedes the *Next → Get started* CTA sequence in `04` PT-01.
+
 ### D-014 · 2026-12-09 · Create the design brain repo
 - **Decision:** UX/UI knowledge lives in versioned Markdown, one file per handoff topic, and agents read it before designing.
 - **Why:** designers and agents need shared context. Designer corrections need to stick instead of repeating.

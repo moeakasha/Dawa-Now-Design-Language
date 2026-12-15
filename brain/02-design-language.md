@@ -46,6 +46,10 @@ Dawa Now sounds like a **trusted local pharmacist who's also good with phones**:
 | Answer | First-person answers | *Yes, I do* / *No, I don't* |
 | Welcome | *Next* → *Get started* → *Continue with Google* | |
 
+### Money
+- Amount first, then the currency as a smaller suffix: **14,700** <sub>SDG</sub>. The suffix is the same weight and colour at about ⅔ size (12 → 8, 18 → 12). Use thousands commas and no decimals.
+- Never write "SDG 14,700". *(Designer rule, 2026-12-10, from `219:15066`)*
+
 ### Microcopy
 - Helper text sits under fields and is reassuring: "We'll only use it for order updates."
 - Placeholders show a realistic example: "e.g. near the mosque, house 12".
@@ -110,6 +114,11 @@ Dawa Now sounds like a **trusted local pharmacist who's also good with phones**:
 
 **Fallback:** Outfit, same weight, wherever Codec Pro can't be loaded (agents via MCP). See `06`.
 
+### Line height & text stacks *(2026-12-15)*
+- Give text **fixed pixel line heights**, as in the BOK invoice: 10.5→14 · 11.5→15 · 12.5→16 · 13.5→17 · 14.5→19 · 16→20 · 24→30.
+- **Never leave Codec Pro on Auto line height with a 1–2 px gap:** Codec's Auto box is smaller than its glyphs, so a title and its caption collide. Until fixed line heights are applied, caption/value stacks use a 6–7 px gap.
+- Frames that hold text **don't clip content** (Auto-height Codec glyphs overflow their box). Only screens clip.
+
 ### Imagery
 - **Welcome:** full-bleed, high-quality photography in a **green set**: real pharmacists, real medicine packs, hands passing a parcel. The bottom fades into deep green so white type reads. Faces are local and warm.
 - **Onboarding intros:** soft 3D-style spot illustrations, about 120–220 px, centred above the title (WhatsApp logo, map pin, pill bottles, notification bell).
@@ -117,5 +126,6 @@ Dawa Now sounds like a **trusted local pharmacist who's also good with phones**:
 
 ### Shape
 - **Pills** for primary actions (radius = half the height).
-- **12** corners on inputs and cards (8 inside bottom sheets).
+- **17** on cards, **12** on inputs, sheets, OTP boxes and banners. Buttons are pills (radius = half the height).
+- **Corner smoothing 100% (iOS-style) on every rounded corner.** Circles excepted (no effect). *(Designer rule, 2026-12-15)*
 - **Circles** for icon buttons (back, current location).

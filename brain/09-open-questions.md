@@ -22,3 +22,5 @@ When one is answered, move it to `08-decision-log.md` and strike it through here
 | Q-15 | **Personas / research** | No formal research yet. Validate the chronic-patient and carer assumptions | Product |
 | Q-16 | **Components and tokens** | When does the foundation move to a component library and tokens? | Lead designer |
 | Q-17 | **Illustration style: one treatment** | The current set mixes a brand logo, soft 3D (location pin with backdrop) and flat gradient (medicines, notifications). Pick flat-plus with or without a circular backdrop (`11` §3) | Lead designer |
+
+- **Outfit vs Codec Pro in MCP-edited text (2026-12-15).** Texts edited through the MCP are Outfit. Should the designer switch them back to Codec Pro and apply fixed line heights (`02` §Line height), so the 6–7 px stack gaps can return to 1–2 px?
